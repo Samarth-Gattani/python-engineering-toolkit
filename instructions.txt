@@ -1,0 +1,44 @@
+ELECTRICAL CALCULATOR - INSTRUCTIONS
+ 
+WHAT YOU NEED:
+1. Python 3 installed on your computer.
+   Check by typing this in a terminal:  python --version
+ 
+HOW TO RUN:
+1. Open a terminal in the project folder.
+2. Type:  python electrical_calculator.py
+3. The menu will appear.
+ 
+HOW TO USE:
+Main menu:
+  1 - Ohm's Law Calculator
+  2 - Power Calculator
+  0 - Exit
+ 
+Type the number of your choice and press Enter.
+ 
+OHM'S LAW (choice 1)
+  1 = Find Voltage (V)      needs: current (A) and resistance (ohms)
+  2 = Find Current (I)      needs: voltage (V) and resistance (ohms)
+  3 = Find Resistance (R)   needs: voltage (V) and current (A)
+ 
+POWER (choice 2)
+  1 = P = V x I             needs: voltage and current
+  2 = P = I x I x R         needs: current and resistance
+  3 = P = V x V / R         needs: voltage and resistance
+ 
+UNITS:
+  Voltage      = volts (V)
+  Current      = amps (A)
+  Resistance   = ohms
+  Power        = watts (W)
+ 
+EXAMPLES TO TRY:
+  Ohm's Law, find current, V = 12, R = 4   -> I = 3.0 amps
+  Power, formula 1, V = 10, I = 2          -> P = 20.0 watts
+ 
+NOTES:
+
+  - Enter numbers only (decimals like 2.5 are fine).
+  - Typing letters instead of numbers will make the program stop with an error.
+  - Resistance or current cannot be zero when dividing by them.
