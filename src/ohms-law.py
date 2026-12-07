@@ -1,19 +1,25 @@
-import math
+"""ELECTRICAL ENGINEERING CALCULATOR 
+Part of : python-engineering-toolkit
+Features: Ohm's Law, Electric power 
+"""
 
-print("Welcome to Electrical calculator")
-print("\n To use Ohm's Law Calculator type 1")
+def get_number(prompt):
 
-print("\n To use Power Calculator type 2")
+    while True:
+        text = input(prompt).strip()
+        if text == "":
+            return None
+        try :
+            return float(text)
+        except ValueError:
+            print("Please Enter a valid Number")
 
-a = int(input("Enter your number: "))
 
-dict = {a}
+def ohms_law():
+    print("\n--- Ohm's Law Calculator(V = I*R)")
+    print("Enter any TWO values. Leave the unknown one blank and press Enter.")
 
-for num in dict:
-    if num ==  1:
-        print("---Ohm's Law Calculator---")
-    elif num == 2:
-        print("---Electric Power Calculator---")
-    else:
-        print("Please Select correct number")
-
+    v = get_number("V(volts): ")
+    i = get_number("I(ampere): ")
+    r = get_number("R (ohms): ")
+    
